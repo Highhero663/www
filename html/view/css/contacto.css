@@ -1,0 +1,77 @@
+:root{
+    --color-fondo:#000000;
+    --color-texto:#ffffff;
+    --color-fondo-header:#000014;
+    --color-error:#DC2626;
+}
+body{
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+header{
+    top:0;
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    background-color:var(--color-fondo-header);
+}
+ul{
+    display:flex;
+    justify-content:space-between;
+    width:100%;
+    padding:20px 50px;
+    margin:0;
+}
+ul a{
+ text-decoration:none;
+ color:var(--color-texto);
+}
+li{
+    list-style-type:none;
+}
+main{
+    margin-top:80px;
+    justify-items: center;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+    border:solid var(--color-texto) 1px;
+    padding: 20px;
+    border-radius:20px;
+}
+label{
+    color:var(--color-texto);
+}
+.correo{
+    width:200px;
+}
+#asunto{
+    width:200px;
+}
+#mensaje{
+    width:600px;
+    height:300px;
+}
+#submit{
+    width:80px;
+    background-color:var(--color-texto);
+}
+#submit:hover{
+    background-color:var(--color-fondo-header);
+    color:var(--color-texto);
+}
+input{
+    height: 20px;
+    margin:10px 0;
+}
+textarea{
+    margin:10px 0;
+}
+p{
+display:none;
+color:var(--color-error);
+}

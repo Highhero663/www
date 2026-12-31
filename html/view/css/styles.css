@@ -1,0 +1,101 @@
+:root{
+    --color-fondo:#000000;
+    --color-texto:#ffffff;
+    --color-fondo-header:#000014;
+}
+body{
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+header{
+    top:0;
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    background-color:var(--color-fondo-header);
+}
+ul{
+    display:flex;
+    justify-content:space-between;
+    width:100%;
+    padding:20px 50px;
+    margin:0;
+}
+ul a{
+ text-decoration:none;
+ color:var(--color-texto);
+}
+li{
+    list-style-type:none;
+}
+article{
+    margin-top:240px;
+}
+#Sobre-mi{
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    scroll-margin-top:80px;
+}
+#Sobre-mi>section{
+    display:flex;
+    align-items:center;
+    padding:10px 0;
+    width:60%;
+    border:var(--color-texto) 1px solid;
+    text-align:center;
+}
+section>div{
+    width:50%;
+    margin-right:70px;
+}
+#Mis-estudios{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    scroll-margin-top:80px;
+}
+#Mis-estudios>section>h2{
+    margin-bottom:40px;
+    text-align:center;
+}
+#Mis-estudios>section{
+    align-items:center;
+    padding:10px 0;
+    width:30%;
+}
+#Mis-estudios>section>section{
+    display:flex;
+    border:var(--color-texto) 1px solid;
+    align-items:center;
+    margin-bottom:30px;
+}
+#Mis-estudios>section>section:hover{
+  box-shadow:0 0 15px rgba(255,255,255,1);
+}
+#Mis-estudios>section>section>div:nth-child(1){
+    display:flex;
+    justify-content:end;
+}
+#Mis-conocimientos{
+    scroll-margin-top:80px;
+}
+#Mis-conocimientos>section>h2{
+    text-align:center;
+}
+#Mis-conocimientos>section:nth-child(2)>section{
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    justify-self: center;
+}
+#Mis-conocimientos>section:nth-child(2)>section>div{
+    margin:0;
+    border:solid var(--color-texto) 1px;
+    padding:0 80px;
+}
+#Mis-conocimientos>section:nth-child(2)>h4{
+    text-align:center;
+}

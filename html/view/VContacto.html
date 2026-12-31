@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/view/css/contacto.css">
+    <title>Contacto</title>
+</head>
+<body>
+    <header>
+        <ul>
+            <li><a href=".">Inicio</a></li>
+
+            <li><a href="index.php?move=proyects">Mis proyectos</a></li>
+            <li><a href="index.php?move=contact">Contacto</a></li>
+        </ul>
+    </header>
+    <main>
+	<h2>Mandame info si estás interesado</h2>
+        <form action="index.php?move=contact&mail=send&action=create" method="POST">
+            <label for="emisor">Correo electronico emisor:</label>
+            <input id="emisor" class="correo" name="emisor">
+	    <p>El correo electronico tiene que incluir @ y .</p>
+	    <label for="receptor" type="hidden">Correo electronico receptor:</label>
+            <input id="receptor" class="correo" name="receptor" value="igorfernandez321@gmail.com" disabled>
+            <label for="asunto">Asunto:</label>
+            <input id="asunto" name="asunto">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+            <input type="submit" id="submit">
+	    <p id="campoVacio">Algún campo está vacio</p>
+        </form>
+    </main>
+</body>
+<script src="view/js/contacto.js"></script>
+</html>
